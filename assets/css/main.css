@@ -1,0 +1,11 @@
+/* ==========================================================================
+   main.css - File tổng hợp toàn bộ CSS của hệ thống moni
+   Thứ tự import: Biến -> Nền tảng -> Bố cục -> Thành phần -> Modal -> Trang -> Auth
+   ========================================================================== */
+@import url('./variables.css');
+@import url('./base.css');
+@import url('./layout.css');
+@import url('./components.css');
+@import url('./modals.css');
+@import url('./pages.css');
+@import url('./auth.css');

@@ -1,0 +1,207 @@
+/* ==========================================================================
+   auth.css - Giao diện 2 cột (Đăng nhập, Đăng ký, Quên & Đặt lại mật khẩu)
+   ========================================================================== */
+.auth-page {
+    display: flex;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+/* Cột trái giới thiệu thương hiệu */
+.auth-left {
+    flex: 0 0 42%;
+    background: #06372b;
+    color: #ffffff;
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.auth-left .brand-logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.auth-hero-content {
+    margin: 40px 0;
+}
+
+.auth-badge-text {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.auth-hero-title {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    margin-bottom: 16px;
+}
+
+.auth-hero-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 420px;
+    margin-bottom: 32px;
+}
+
+.auth-preview-card {
+    background: #edf8f3;
+    border-radius: 20px;
+    padding: 24px;
+    color: var(--text-primary);
+    max-width: 440px;
+}
+
+.auth-preview-card .preview-title {
+    font-size: 13px;
+    color: #0d7d6c;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.auth-preview-card .preview-amount {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.auth-preview-card .preview-trend {
+    font-size: 13px;
+    color: #0d7d6c;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.preview-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    height: 60px;
+}
+
+.preview-bars .bar {
+    flex: 1;
+    background: #99d5c4;
+    border-radius: 6px;
+}
+
+.preview-bars .bar.active {
+    background: #0d7d6c;
+}
+
+.auth-left-footer {
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.5;
+}
+
+.auth-left-footer p.bold {
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+/* Cột phải chứa form nhập liệu */
+.auth-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 60px;
+    background: #ffffff;
+}
+
+.auth-form-container {
+    max-width: 420px;
+    width: 100%;
+    margin: auto;
+}
+
+.auth-header {
+    margin-bottom: 28px;
+}
+
+.auth-back-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.auth-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.google-auth-btn {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--border-color);
+    background: #ffffff;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: background 0.15s;
+    margin-top: 14px;
+}
+
+.google-auth-btn:hover {
+    background: #f9fafb;
+}
+
+.auth-divider {
+    text-align: center;
+    margin: 20px 0 16px 0;
+    font-size: 12px;
+    color: var(--text-hint);
+    position: relative;
+}
+
+.auth-footer-note {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.auth-footer-note a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.auth-page-footer {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    font-size: 12.5px;
+    color: var(--text-hint);
+    margin-top: 24px;
+}

@@ -1,0 +1,110 @@
+/* ==========================================================================
+   pages.css - Style riêng cho Danh mục, Ví tiền, Ngân sách & In báo cáo
+   ========================================================================== */
+
+/* Thẻ danh mục & Ví tiền (Item Box Cards) */
+.item-box-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.item-box-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.item-box-card .card-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.item-code-tag {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #e8f5f1;
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-name-group h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.item-name-group p {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.item-box-card .card-bottom-amount {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-top: 12px;
+}
+
+.item-box-card .card-period-label {
+    font-size: 12px;
+    color: var(--text-hint);
+    float: right;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+/* Màu thẻ Ví tiền (Wallet Card Themes) */
+.wallet-card-dark {
+    background: #093c32 !important;
+    color: #ffffff;
+    border-color: #093c32 !important;
+}
+
+.wallet-card-dark h4,
+.wallet-card-dark .card-bottom-amount {
+    color: #ffffff !important;
+}
+
+.wallet-card-dark p,
+.wallet-card-dark .card-period-label {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.wallet-card-mint {
+    background: #edf4f0;
+    border-color: #dcece3;
+}
+
+.wallet-card-pink {
+    background: #fdf2f7;
+    border-color: #fae1ed;
+}
+
+.wallet-card-purple {
+    background: #f3f0fa;
+    border-color: #e5def5;
+}
+
+/* Style khi bấm Tải/In báo cáo */
+@media print {
+    .sidebar, .top-header, .page-actions {
+        display: none !important;
+    }
+    .main-content {
+        margin-left: 0 !important;
+    }
+    .page-wrapper {
+        padding: 0 !important;
+    }
+}

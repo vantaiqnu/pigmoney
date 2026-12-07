@@ -1,0 +1,53 @@
+/* ==========================================================================
+   variables.css - Biến màu sắc, font chữ, bo góc và đổ bóng toàn hệ thống
+   (Chỉnh sửa màu chủ đạo hoặc font chữ tại đây sẽ áp dụng cho toàn bộ web)
+   ========================================================================== */
+:root {
+    /* Màu thương hiệu chính (Xanh ngọc moni) */
+    --primary: #0b7a66;
+    --primary-hover: #086353;
+    --primary-dark: #075043;
+    --primary-darkest: #06392f;
+    --primary-light: #e8f5f1;
+    --primary-surface: #f0f8f5;
+
+    /* Màu nền */
+    --card-dark-bg: #093c32;
+    --bg-page: #f7f9fa;
+    --bg-card: #ffffff;
+    --bg-sidebar: #ffffff;
+
+    /* Màu viền */
+    --border-color: #eaedf0;
+    --border-light: #f1f4f6;
+
+    /* Màu chữ */
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --text-muted: #6b7280;
+    --text-hint: #9ca3af;
+
+    /* Màu trạng thái Thu / Chi / Cảnh báo */
+    --expense-red: #d33838;
+    --expense-light: #fef2f2;
+    --income-green: #0b7a66;
+    --income-light: #ecfdf5;
+    --warning-orange: #d97706;
+    --warning-light: #fef3c7;
+    --purple-chart: #7262c9;
+    --purple-light: #f3f0fa;
+
+    /* Màu hộp gợi ý Mint */
+    --mint-box: #eaf4ef;
+    --mint-box-text: #0b7a66;
+
+    /* Kiểu chữ & Bo góc & Đổ bóng */
+    --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 22px;
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.02);
+    --shadow-dropdown: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
